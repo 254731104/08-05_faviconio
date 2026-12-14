@@ -1,0 +1,20 @@
+# Favicon Generator — full context
+
+Favicon Generator is a static, client-side website that creates favicon files from a text label or an emoji. The user types a label, chooses a background color, a foreground color, a font family and a corner radius, then previews the result at seven sizes before downloading files. All drawing uses the HTML Canvas API. All export containers are assembled directly in JavaScript, so the site needs no backend, no build step, no font service and no third-party library.
+
+## Output files
+- favicon-16.png, favicon-32.png, favicon-48.png, favicon-64.png
+- apple-touch-icon.png (180 by 180 pixels, square because iOS applies its own mask)
+- favicon-192.png and favicon-512.png for progressive web apps
+- favicon.ico with 16, 32, 48 and 64 pixel PNG entries in a hand-built Vista-style container
+- favicon.svg with XML-escaped label text
+- favicon-pack.zip, a store-only archive containing the nine files above
+
+## Code snippet
+The generator emits link rel icon tags for 16 and 32 pixel PNG files, an apple-touch-icon tag for the 180 pixel file and a link to the SVG icon. A Markdown variant emits an image reference to the 32 pixel icon.
+
+## Privacy
+Preferences are kept in the browser under keys prefixed favicon-. The theme key is favicon-theme. Nothing is transmitted to a server. Export files are generated on the device and downloaded directly.
+
+## Long-tail guidance
+The emoji page explains single-glyph icons, glyph limits and system emoji fonts. The text page explains initials, monograms and legibility at small sizes. The tutorial covers downloading, uploading to a web host, clearing caches and verifying the result. The FAQ explains why ICO files stop at 64 pixels, why SVG emoji can vary across platforms and how Apple Touch Icons are masked.

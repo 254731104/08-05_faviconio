@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Favicon FAQ — Formats, Sizes, Emoji and Privacy</title>
+<meta name="description" content="Answers to common favicon questions: which sizes to use, how ICO files work, why emoji vary by device and how Apple Touch Icons are displayed.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://favicon-generator-alv.pages.dev/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Favicon Generator">
+<meta property="og:title" content="Favicon FAQ — Formats, Sizes, Emoji and Privacy">
+<meta property="og:description" content="Answers to common favicon questions: which sizes to use, how ICO files work, why emoji vary by device and how Apple Touch Icons are displayed.">
+<meta property="og:url" content="https://favicon-generator-alv.pages.dev/faq.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Favicon FAQ","url":"https://favicon-generator-alv.pages.dev/faq.html","description":"Common questions about generating and installing favicons."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What sizes does the favicon generator export?","acceptedAnswer":{"@type":"Answer","text":"The generator draws PNG files at 16, 32, 48, 64, 180, 192 and 512 pixels. The ICO file contains 16, 32, 48 and 64 pixel entries. Sizes above 256 pixels are kept as separate PNG files because they require special encoding inside an ICO directory."}},{"@type":"Question","name":"Is my text or emoji uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Drawing, escaping, packaging and downloading all happen in your browser. Settings are saved in localStorage under keys prefixed favicon-, and the theme choice uses favicon-theme. Nothing is transmitted when you generate or export an icon."}},{"@type":"Question","name":"Why does my emoji look different on another computer?","acceptedAnswer":{"@type":"Answer","text":"Color emoji artwork is provided by the operating system and its installed fonts. The site adds Segoe UI Emoji, Apple Color Emoji and Noto Color Emoji as fallbacks but does not ship a font. Use the PNG or ICO export when you need identical pixels everywhere."}},{"@type":"Question","name":"Can I use more than one character?","acceptedAnswer":{"@type":"Answer","text":"Yes. The input supports up to sixty four Unicode graphemes. The drawing routine reduces the font size as the label grows and applies an extra reduction for dense labels in the smallest previews. For best results, keep a favicon label to two or three characters."}},{"@type":"Question","name":"What is an Apple Touch Icon?","acceptedAnswer":{"@type":"Answer","text":"It is the image iOS uses when a website is added to the home screen. The generator creates a square 180 by 180 PNG named apple-touch-icon.png and leaves its corners square because iOS applies its own rounded mask. The generated HTML includes the correct link tag."}},{"@type":"Question","name":"How do I add the icon to my website?","acceptedAnswer":{"@type":"Answer","text":"Download the pack, extract it into the public root of your site and paste the generated link tags into the head section. The snippet links the 16 and 32 pixel PNG files, the Apple Touch Icon and the SVG file. A Markdown variant is available for documentation."}},{"@type":"Question","name":"Does the SVG export support special characters?","acceptedAnswer":{"@type":"Answer","text":"Yes. Ampersands, angle brackets, quotes and apostrophes are escaped before the text node is inserted, so a label such as A and B produces valid XML. If you rely on color emoji, remember that SVG emoji rendering depends on the viewer's system fonts."}},{"@type":"Question","name":"Is there a limit on favorites?","acceptedAnswer":{"@type":"Answer","text":"You can keep twelve favorites and eight recent configurations. Each favorite stores the full configuration and, when it is small enough, a 64 pixel thumbnail. When you reach the limit, remove an older favorite before saving another one."}}]}</script>
+<script>window.FAVICON_SITE={"brand":"Favicon Generator","baseUrl":"https://favicon-generator-alv.pages.dev","basePath":"/","adsenseEnabled":false};(function(){var t=null;try{t=localStorage.getItem("favicon-theme")}catch(e){}if(t!=="dark"&&t!=="light"&&t!=="auto")t="auto";var r=t==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.setAttribute("data-theme",r);document.documentElement.setAttribute("data-theme-choice",t)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Favicon Generator home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9 9h6v6H9z"/></svg></span>
+      <span>Favicon Generator</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/">Generator</a>
+      <a href="/emoji-favicon.html">Emoji</a>
+      <a href="/text-favicon.html">Text</a>
+      <a href="/how-to.html">How-to</a>
+      <a href="/faq.html" class="active">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+      <a href="/#generator" class="btn btn-primary btn-sm">Start making</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section-sm"><div class="container prose"><span class="eyebrow">Quick answers</span>
+  <h1 style="font-size:clamp(28px,4vw,40px);letter-spacing:-.03em">Favicon questions, answered</h1>
+  <p style="color:var(--text-muted)">Everything you need to know about icon formats, local privacy and browser caching.</p></div></section><section class="section-sm">
+  <div class="container">
+    <div class="faq-layout">
+      <div class="prose" style="margin:0">
+        <h2>Frequently asked questions about favicon files</h2>
+        <p>This page collects the questions people ask most often when they turn a word or an emoji into a website icon. The short answers below cover file formats, sizing rules, privacy and browser behavior. If something is still unclear, the tutorial page walks through downloading, uploading and verifying the files step by step, and the contact page explains how to reach the site owner.</p>
+        <div class="faq-items">
+          <details class="faq-item" open><summary>What sizes does the favicon generator export?</summary><p>The generator draws PNG files at 16, 32, 48, 64, 180, 192 and 512 pixels and packages them with an ICO and an SVG. Each size is drawn separately for maximum clarity.</p></details>
+          <details class="faq-item"><summary>Is my text or emoji uploaded to a server?</summary><p>No. All rendering and packaging happens locally in the browser, and settings stay in localStorage on your device.</p></details>
+          <details class="faq-item"><summary>Why does my emoji look different on another computer?</summary><p>Color emoji artwork comes from the local operating system. Export PNG or ICO when you need identical pixels on every platform.</p></details>
+          <details class="faq-item"><summary>Can I use more than one character?</summary><p>Yes, up to sixty four Unicode graphemes. Two or three characters usually remain legible at the smallest sizes.</p></details>
+          <details class="faq-item"><summary>What is an Apple Touch Icon?</summary><p>It is the 180 by 180 PNG that iOS shows on a home screen shortcut. The exported file has square corners because iOS applies its own mask.</p></details>
+          <details class="faq-item"><summary>How do I add the icon to my website?</summary><p>Upload the files to your public root and paste the generated link tags into the head section of your pages.</p></details>
+          <details class="faq-item"><summary>Does the SVG export support special characters?</summary><p>Yes. Ampersands, angle brackets and quotes are escaped before insertion, so the generated file remains valid XML.</p></details>
+          <details class="faq-item"><summary>Is there a limit on favorites?</summary><p>You can save twelve favorites and view eight recent configurations. Remove an old favorite when you reach the limit.</p></details>
+        </div>
+        <h3>Why favicon caching is confusing</h3>
+        <p>Browsers keep favicon images in a separate cache and may continue showing an old icon after you replace the files. A hard refresh, a new private window or a different browser usually confirms that the new files are live. If you control the server, adding a version query string to the icon href can force a refresh, although most hosts simply overwrite the existing filenames. Keeping the conventional filenames from the download pack means you do not need to change your HTML when you update the design.</p>
+        <h3>Choosing between PNG, ICO and SVG</h3>
+        <p>ICO remains the most compatible choice for desktop browser tabs because it can hold several resolutions in one file. PNG files are required by modern browsers, progressive web apps and iOS. SVG is useful for a sharp vector mark on high density screens, but emoji inside an SVG depends on local fonts. Uploading all three formats, as the generated snippet does, gives the widest coverage with very little effort.</p>
+      </div>
+      <aside>
+        <div class="ad-slot">Advertisement space · advertising is currently disabled</div>
+        <div class="card" style="margin-top:20px"><h3>Need a hand?</h3><p>Read the installation tutorial or send a question through the contact page. The generator itself always works offline.</p><a class="btn btn-ghost btn-sm" href="/how-to.html" style="margin-top:12px">Open tutorial</a></div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9 9h6v6H9z"/></svg></span><span>Favicon Generator</span></a>
+        <p>Free, private favicon tools that run entirely in your browser. No uploads, no accounts, no waiting.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Favicon Generator</a><a href="/emoji-favicon.html">Emoji Favicon</a><a href="/text-favicon.html">Text Favicon</a><a href="/how-to.html">How to Install</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="/faq.html">FAQ</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/llms.txt">LLM Summary</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/sitemap.xml">Sitemap</a></div>
+    </div>
+    <div class="footer-bottom"><span>@ 2026 Favicon Generator. All rights reserved.</span><span>Built for the open web.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "brand": "Favicon Generator",
+  "baseUrl": "https://favicon-generator-alv.pages.dev",
+  "basePath": "/",
+  "themeKey": "favicon-theme",
+  "storagePrefix": "favicon-",
+  "sizes": [16, 32, 48, 64, 180, 192, 512],
+  "adsense": {
+    "enabled": false,
+    "publisherId": ""
+  }
+}

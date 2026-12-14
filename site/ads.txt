@@ -1,0 +1,2 @@
+# ads.txt for favicon-generator-alv.pages.dev
+# Advertising is not enabled for this site. No partner entries are published.
